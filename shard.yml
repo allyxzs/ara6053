@@ -1,0 +1,10 @@
+name: ara6053
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cleaning & Collection Chronicler — home recycling diary (ARA 6053, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6053:
+    main: src/main.cr
